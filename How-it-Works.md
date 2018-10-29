@@ -1,35 +1,20 @@
 This page provides a technical description of the project and explains the working of the project.
 
-Features
+### Features
+* Document(s) conversion to PDF
 
-In this application a user can
+### API Used
+This application used GroupDocs.Conversion-cloud API SDK for .Net to convert documents to PDF format
 
-Compare documents
-View compared document
-Download compared document
-APIs Used
+### Description of Code
+* **Default.aspx**
+Is the web page for file present under “WEB-INF” folder in “src/main/webapp” folder which contains the html. It gets two documents compare them and shows the compared document.
 
-This application used GroupDocs.Comparison API for Java v16.11.0 to compare two documents and GroupDocs.Viewer API for Java v3.7.0 to view the compared document.
-
-Description of Code:
-
-Index.jsp
-Is the file present under “WEB-INF” folder in “src/main/webapp” folder which contains the html. It gets two documents compare them and shows the compared document.
-
-FileUploadController.java
+* **Conversion.cs**
 Is the controller file present under “Controllers” folder “src/main/java/com/docs/controller” which contains code implementation of uploading two documents, verification of their extensions and make them ready for comparison.
 
-ComparisonGenerator.java
+* **Storage.cs**
 Is the class present under “src/main/java/com/docs/comparison” folder which contains the code implementation of comparing two documents using GroupDocs.Comparison API.
 
-ViewGenerator.java
+* **Constants.cs**
 Is the class present under “src/main/java/com/docs/viewer” folder which contains the code implementation of converting compared document into image using GroupDocs.Viewer API.
-
- Pages 4
-
-Find a Page…
-Home
-Application in Action
-Configuration Steps
-How it Works
-Clone this wiki locally
