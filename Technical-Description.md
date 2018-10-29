@@ -1,13 +1,6 @@
-This page provides a technical description of the project and explains the working of the project.
-
-### Features
-* Document(s) conversion to PDF
-* Moving Document(s) to another Directory
-
-### API Used
 This application uses **GroupDocs.Conversion-Cloud** and **GroupDocs.Storage-Cloud** API SDK for .Net to convert documents to PDF and move them to another directory.
 
-### Description of Code
+### Code Description
 * **Default.aspx**
 is the web page under web project “PDFFilesConversion” which contains the functionality of file(s) conversion to PDF. It contains two list boxes and a convert button.
 
