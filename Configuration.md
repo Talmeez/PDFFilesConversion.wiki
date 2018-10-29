@@ -1,10 +1,10 @@
 This page provides a technical description of the project and explains the working of the project.
 
-Features
+## Features
 
 In this application a user can
 
-Compare documents View compared document Download compared document APIs Used
+Convert the Document(s) using 
 
 This application used GroupDocs.Comparison API for Java v16.11.0 to compare two documents and GroupDocs.Viewer API for Java v3.7.0 to view the compared document.
 
