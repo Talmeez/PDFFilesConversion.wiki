@@ -1,23 +1,22 @@
-This page provides a technical description of the project and explains the working of the project.
+This page contains the necessary information needed to run the project on the user's system.
 
-## Features
+### Environment
 
-In this application a user can
+This Project has been built on Visual Studio 2013 with .Net Framework 4.0. In order to run the application, the user must have Visual Studio 2013 or later version installed on his system with support of .Net Framework 4.0 or higher version.
 
-Convert the Document(s) using 
+### Download/Clone
 
-This application used GroupDocs.Comparison API for Java v16.11.0 to compare two documents and GroupDocs.Viewer API for Java v3.7.0 to view the compared document.
+[Download Project](https://github.com/Talmeez/PDFFilesConversion/archive/master.zip)
 
-Description of Code:
+The project can also be clone from the project's [link](https://github.com/Talmeez/PDFFilesConversion) on github.
 
-Index.jsp Is the file present under “WEB-INF” folder in “src/main/webapp” folder which contains the html. It gets two documents compare them and shows the compared document.
+### Configuration
 
-FileUploadController.java Is the controller file present under “Controllers” folder “src/main/java/com/docs/controller” which contains code implementation of uploading two documents, verification of their extensions and make them ready for comparison.
-
-ComparisonGenerator.java Is the class present under “src/main/java/com/docs/comparison” folder which contains the code implementation of comparing two documents using GroupDocs.Comparison API.
-
-ViewGenerator.java Is the class present under “src/main/java/com/docs/viewer” folder which contains the code implementation of converting compared document into image using GroupDocs.Viewer API.
-
-Pages 4
-
-Find a Page… Home Application in Action Configuration Steps How it Works Clone this wiki locally
+* Create an account on "https://dashboard.groupdocs.cloud".
+* Get default app Credentials or Create new app under tab "my apps".
+* Create two folders under tab "My Files" having name "Source" and "Output_Dir"
+* Extract the downloaded or cloned project.
+* Open "_PDFFilesConversion.sln_" file from extracted directory.
+* Set credentials of the app against AppSid and Appkey in web.config file.
+* Build the project.
+* Run the application.
