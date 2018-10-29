@@ -5,7 +5,7 @@ This page provides a technical description of the project and explains the worki
 * Moving Document(s) to another Directory
 
 ### API Used
-This application uses **GroupDocs.Conversion-cloud** and **GroupDocs.Storage-cloud** API SDK for .Net to convert documents to PDF and move them to another directory.
+This application uses **GroupDocs.Conversion-Cloud** and **GroupDocs.Storage-Cloud** API SDK for .Net to convert documents to PDF and move them to another directory.
 
 ### Description of Code
 * **Default.aspx**
