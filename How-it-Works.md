@@ -2,19 +2,20 @@ This page provides a technical description of the project and explains the worki
 
 ### Features
 * Document(s) conversion to PDF
+* Moving Document(s) to another Directory
 
 ### API Used
-This application used GroupDocs.Conversion-cloud API SDK for .Net to convert documents to PDF format
+This application uses **GroupDocs.Conversion-cloud** and **GroupDocs.Storage-cloud** API SDK for .Net to convert documents to PDF and move them to another directory.
 
 ### Description of Code
 * **Default.aspx**
-Is the web page for file present under “WEB-INF” folder in “src/main/webapp” folder which contains the html. It gets two documents compare them and shows the compared document.
+is the web page under web project “PDFFilesConversion” which contains the functionality of file(s) conversion to PDF. It contains two list boxes and a convert button.
 
 * **Conversion.cs**
-Is the controller file present under “Controllers” folder “src/main/java/com/docs/controller” which contains code implementation of uploading two documents, verification of their extensions and make them ready for comparison.
+is the Conversion file present under web project “PDFFilesConversion” folder “ConversionAPI” which contains implementation of converting the documents to PDF format by using **GroupDocs.Conversion-Cloud** API SDK and saving them to another folder "conversion" of GroupDocs Cloud storage.
 
 * **Storage.cs**
-Is the class present under “src/main/java/com/docs/comparison” folder which contains the code implementation of comparing two documents using GroupDocs.Comparison API.
+is the Storage file exist under web project “PDFFilesConversion” folder “StorageAPI” which contains implementation of getting list of files information of a GroupDocs Cloud storage directory and moving the documents to another directory by using **GroupDocs.Storage-Cloud** API SDK.
 
 * **Constants.cs**
-Is the class present under “src/main/java/com/docs/viewer” folder which contains the code implementation of converting compared document into image using GroupDocs.Viewer API.
+is the Constants file present under web project “PDFFilesConversion” folder “Constant” which contains Constants information used in this project.
